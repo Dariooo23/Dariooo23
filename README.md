@@ -7,7 +7,7 @@ I study Computer Science and Artificial Intelligence, two degrees in parallel, a
 - First author of [STAGE](https://gmum.github.io/STAGE/), a way to make a text-to-3D model forget a chosen concept ([paper](https://arxiv.org/abs/2610.01302), [code](https://github.com/gmum/STAGE)).
 
 ### 🏆 Algorithms and maths
-- **Polish Olympiad in Informatics (OI):** finalist, 2021/22
+- **Polish Olympiad in Informatics (OI):** Finals, 2021/22
 - **Polish Mathematical Olympiad (OM):** regional stage
 - **Lockheed Martin Code Quest 2024:** 1st in Poland, 10th in the world (Advanced category)
 - **Polish AI Olympiad:** now on the other side, as the author of a problem for the 2026/27 edition
