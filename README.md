@@ -21,7 +21,6 @@ I study Computer Science and Artificial Intelligence, two degrees in parallel, a
 ### 🛠️ What I use most
 - **Machine learning:** Python, PyTorch, NumPy, SciPy, Jupyter, SLURM
 - **Algorithms:** C++
-- **Quant:** portfolio optimisation, genetic algorithms, Monte Carlo simulation
 
 ### 🌌 More
 Everything else is at **[karoldziekan.com](https://karoldziekan.com)**, where you can teach a neural network in your browser or try to beat my genetic algorithm.
